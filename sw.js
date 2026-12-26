@@ -1,6 +1,6 @@
 /* keeps the whole app on the phone. VERSION changes by itself with every build */
 var MINE = "trip " + self.registration.scope + " ", // other apps on the same address keep theirs
-  VERSION = MINE + "trip-fbf420b083",
+  VERSION = MINE + "trip-e45cb4e82d",
   FILES = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", function (e) {
